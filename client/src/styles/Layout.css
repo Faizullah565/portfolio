@@ -1,0 +1,69 @@
+/* Main layout wrapper */
+.sidebar-section {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Fixed sidebar */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 250px;
+  background-color: #1c1c1c;
+  color: #fff;
+  overflow-y: auto;
+  transition: all 0.3s ease-in-out;
+  z-index: 1000;
+}
+
+/* Collapsed sidebar */
+.sidebar-toggle.sidebar {
+  width: 70px;
+}
+
+/* Toggle icons */
+.sidebar-toggle-icons {
+    margin-top: 80px;
+  padding: 1rem;
+  text-align: right;
+  cursor: pointer;
+}
+
+.sidebar-toggle-icons svg{
+    background-color: rgb(242, 136, 60);
+
+}
+
+/* Main content area */
+.layout-content-container {
+  margin-left: 250px; /* same as sidebar width */
+  padding: 20px;
+  flex: 1;
+  transition: margin-left 0.3s ease-in-out;
+}
+
+/* If sidebar is collapsed, shift content accordingly */
+.sidebar-toggle + .layout-content-container {
+  margin-left: 70px;
+}
+
+/* Responsive: Mobile */
+@media screen and (max-width: 768px) {
+  .sidebar {
+    position: absolute;
+    width: 100%;
+    height: auto;
+    transform: translateX(-100%);
+  }
+
+  .sidebar-toggle.sidebar {
+    transform: translateX(0);
+  }
+
+  .layout-content-container {
+    margin-left: 0;
+    padding: 15px;
+  }
+}

@@ -1,0 +1,18 @@
+#resume {
+  background: linear-gradient(to right, #f8f9fa, #e9ecef);
+  border-top: 2px solid #dee2e6;
+}
+
+#resume h2 {
+  font-weight: 700;
+}
+
+#resume a.btn {
+  transition: all 0.3s ease;
+}
+
+#resume a.btn:hover {
+  background-color: #0d6efd;
+  color: #fff;
+  transform: scale(1.05);
+}

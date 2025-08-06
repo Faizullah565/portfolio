@@ -1,0 +1,29 @@
+.navbar-profile-pic img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    display: flex;
+    vertical-align: middle;
+    margin: auto;
+    /* margin-top: 10px; */
+}
+
+.nav-item{
+    color: white;
+    margin-top: 10px;
+    margin-left: 20px;
+}
+.nav-link{
+    margin-top: 10px;
+    cursor: pointer;
+}
+.nav-link svg{
+    margin-right: 10px;
+}
+.nav-link a :hover{
+    color: #f29f67 !important;
+}
+.nav-link a{
+    text-decoration: none;
+    color: white;
+}

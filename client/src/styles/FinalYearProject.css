@@ -1,0 +1,18 @@
+.final-year-project {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.section-title {
+  font-weight: 700;
+  color: #20c997; /* Bootstrap's teal */
+}
+
+.project-card {
+  border-left: 5px solid #20c997;
+  transition: transform 0.3s ease;
+  background: #ffffff;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}

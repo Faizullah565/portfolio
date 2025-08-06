@@ -1,0 +1,101 @@
+/* HomePage.css */
+
+.home-container {
+  background-color: #f5f7fa; /* Light Gray */
+  min-height: 100vh;
+  color: #0a1f44; /* Navy Blue text */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease-in-out;
+  padding: 20px;
+}
+
+/* Reduce width when sidebar is open */
+.home-container-expand {
+  width: 80% !important;
+  margin-left: auto;
+  transition: width 0.3s ease-in-out;
+}
+
+/* Main inner content */
+.home-content {
+  text-align: center;
+  padding: 40px;
+  background-color: #ffffff; /* White card */
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.05);
+}
+
+/* Headings */
+.home-content h2 {
+  font-size: 28px;
+  font-weight: 400;
+  margin-bottom: 10px;
+  color: #0a1f44; /* Navy Blue */
+}
+
+.home-content h1 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #4a4a4a; /* Dark gray for contrast */
+}
+
+/* Buttons */
+.home-buttons {
+  margin-top: 30px;
+}
+
+.hire-me,
+.my-resume {
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.hire-me {
+  background-color: #0a1f44; /* Navy Blue */
+  color: #fff;
+  border: none;
+}
+
+.hire-me:hover {
+  background-color: #06152e;
+}
+
+.my-resume {
+  background-color: #6c757d; /* Soft gray-blue */
+  color: #fff;
+  border: none;
+}
+
+.my-resume:hover {
+  background-color: #5a6268;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .home-content {
+    padding: 20px;
+  }
+
+  .home-content h1 {
+    font-size: 28px;
+  }
+
+  .home-content h2 {
+    font-size: 22px;
+  }
+
+  .hire-me,
+  .my-resume {
+    width: 100%;
+    margin: 8px 0;
+
+  }
+}
+a.btn.btn-success.my-resume {
+    margin-left: 10px;
+}
